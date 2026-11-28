@@ -1,1 +1,183 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="AUREL botanical skincare — an editorial skincare concept."><link rel="icon" href="/assets/favicon.svg"><title>AUREL — Naturally radiant</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Manrope:wght@400;600&display=swap"></head><body><div class="intro" aria-hidden="true">AUREL</div><header><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#ingredients">Ingredients</a></nav><a class="brand" href="#home" aria-label="Aurel home">AUREL</a><a class="nav-cta" href="#ritual">Discover ↗</a></header><main><div class="story"><div class="stage"><img class="floating-jar" src="/assets/images/product-jar.webp" alt="" aria-hidden="true"></div><section id="home" class="scene hero"><div class="hero-copy"><p class="eyebrow">Botanical skincare · 01</p><h1>RADIANCE</h1><p class="tagline">Naturally radiant.</p><p>Beauty rooted in nature.</p><a class="scroll-link" href="#ingredients">Scroll to discover ↓</a></div><img class="static-jar" src="/assets/images/product-jar.webp" alt="AUREL botanical hydration cream"></section><section id="ingredients" class="scene ingredients"><div class="ingredient-copy"><p class="eyebrow">02 / Botanical ingredients</p><h2>Nourish.</h2><div class="ingredient-grid" id="ingredient-grid"></div></div><img class="static-jar" src="/assets/images/product-jar.webp" alt="AUREL cream"></section><section id="benefits" class="scene benefits"><div class="benefit-copy"><p class="eyebrow">03 / The experience</p><h2>Care that feels <em>natural.</em></h2><p>Deep hydration</p><p>Soothing care</p><p>Soft, radiant skin</p></div><div class="halo"></div><img class="hand" src="/assets/images/hand.webp" alt="Open palm"><img class="static-jar" src="/assets/images/product-jar.webp" alt="AUREL cream"></section><section id="ritual" class="scene ritual"><div class="ritual-copy"><p class="eyebrow">04 / Your daily ritual</p><h2>Make time <em>for yourself.</em></h2><p>Botanical Hydration Cream · 50 ml</p><a class="cta" href="#home">Rediscover AUREL ↑</a><small>Fictional skincare concept · Portfolio project</small></div><img class="static-jar" src="/assets/images/product-jar.webp" alt="AUREL cream"></section></div></main><script type="module" src="/src/main.js"></script></body></html>
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AUREL botanical skincare — an editorial skincare concept.">
+
+  <link rel="icon" href="/assets/favicon.svg">
+
+  <title>AUREL — Naturally radiant</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Manrope:wght@400;600&display=swap">
+</head>
+
+<body>
+
+  <!-- Intro animation -->
+  <div class="intro" aria-hidden="true">
+    <div class="intro-inner">
+      <span class="intro-word">AUREL</span>
+      <span class="intro-tag">Naturally radiant.</span>
+      <span class="intro-line"></span>
+    </div>
+  </div>
+
+  <!-- Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Navigation -->
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#ingredients">Ingredients</a>
+      <a class="benefits-nav" href="#benefits">Benefits</a>
+    </nav>
+
+    <a class="brand" href="#home" aria-label="Aurel home">
+      AUREL
+    </a>
+
+    <a class="nav-cta" href="#ritual">Discover ↗</a>
+
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <div class="story">
+
+      <!-- Floating product stage -->
+      <div class="stage" aria-hidden="true">
+        <div class="floating-jar" aria-hidden="true">
+          <div class="jar-parallax">
+            <img
+              class="jar-image"
+              src="/assets/images/product-jar.webp"
+              alt=""
+              width="937"
+              height="800"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 01: Hero -->
+      <section id="home" class="scene hero">
+
+        <div class="hero-copy">
+          <p class="eyebrow">Botanical skincare · 01</p>
+
+          <h1>RADIANCE</h1>
+
+          <p class="tagline">Naturally radiant.</p>
+          <p>Beauty rooted in nature.</p>
+
+          <a class="scroll-link" href="#ingredients">
+            Scroll to discover ↓
+          </a>
+        </div>
+
+        <img
+          class="static-jar"
+          src="/assets/images/product-jar.webp"
+          alt="AUREL botanical hydration cream"
+          width="937"
+          height="800"
+        >
+
+      </section>
+
+      <!-- Scene 02: Ingredients -->
+      <section id="ingredients" class="scene ingredients">
+
+        <div class="ingredient-copy">
+          <p class="eyebrow">02 / Botanical ingredients</p>
+
+          <h2>Nourish.</h2>
+
+          <div class="ingredient-grid" id="ingredient-grid"></div>
+        </div>
+
+        <img
+          class="static-jar"
+          src="/assets/images/product-jar.webp"
+          alt="AUREL cream"
+          width="937"
+          height="800"
+        >
+
+      </section>
+
+      <!-- Scene 03: Benefits -->
+      <section id="benefits" class="scene benefits">
+
+        <div class="benefit-copy">
+          <p class="eyebrow">03 / The experience</p>
+
+          <h2>Care that feels <em>natural.</em></h2>
+
+          <p>Deep hydration</p>
+          <p>Soothing care</p>
+          <p>Soft, radiant skin</p>
+        </div>
+
+        <div class="halo"></div>
+
+        <img
+          class="hand"
+          src="/assets/images/hand.webp"
+          alt="Open palm"
+          width="1600"
+          height="515"
+          decoding="async"
+        >
+
+        <img
+          class="static-jar"
+          src="/assets/images/product-jar.webp"
+          alt="AUREL cream"
+          width="937"
+          height="800"
+        >
+
+      </section>
+
+      <!-- Scene 04: Daily ritual -->
+      <section id="ritual" class="scene ritual">
+
+        <div class="ritual-copy">
+          <p class="eyebrow">04 / Your daily ritual</p>
+
+          <h2>Make time <em>for yourself.</em></h2>
+
+          <p>Botanical Hydration Cream · 50 ml</p>
+
+          <a class="cta" href="#home">
+            Rediscover AUREL ↑
+          </a>
+
+          <small>Fictional skincare concept · Portfolio project</small>
+        </div>
+
+        <img
+          class="static-jar"
+          src="/assets/images/product-jar.webp"
+          alt="AUREL cream"
+          width="937"
+          height="800"
+        >
+
+      </section>
+
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
