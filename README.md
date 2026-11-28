@@ -1,4 +1,4 @@
-# AUREL — Naturally Radiant
+﻿# AUREL - Naturally Radiant
 
 A luxury botanical skincare website concept combining minimalist editorial design, immersive product storytelling, and cinematic scroll-driven animations.
 
@@ -49,7 +49,7 @@ The website guides visitors through an interactive product journey, from botanic
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/aurel-skincare.git
+git clone https://github.com/ChamiNarasinghe/aurel-skincare.git
 cd aurel-skincare
 ```
 
