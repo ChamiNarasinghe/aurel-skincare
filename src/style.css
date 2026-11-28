@@ -1,6 +1,5 @@
-
 /* ========================================
-   AUREL - VERSION 2
+   AUREL
    Premium Botanical Skincare
    ======================================== */
 
@@ -1146,5 +1145,51 @@ nav a[aria-current="location"]::after { transform: scaleX(1); }
     top: 52%;
     right: 5%;
     width: 43vw;
+  }
+}
+
+/* V4.4 — Final mobile benefits composition */
+@media (max-width: 700px) {
+  .benefits {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .benefits .halo {
+    width: min(76vw, 320px);
+    left: 50%;
+    right: auto;
+    top: auto;
+    bottom: 13%;
+    transform: translateX(-50%);
+    opacity: 0.85;
+    z-index: 0;
+  }
+
+  .benefits .static-jar {
+    position: relative;
+    z-index: 4;
+    margin-top: 20px;
+    margin-bottom: 8px;
+  }
+
+  .benefits .hand {
+    position: relative;
+    z-index: 3;
+  }
+
+  .benefits .benefit-copy {
+    position: relative;
+    z-index: 5;
+  }
+
+  .benefit-copy > p:not(.eyebrow):hover {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .benefits .static-jar {
+    margin-top: 16px;
   }
 }
