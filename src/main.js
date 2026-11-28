@@ -79,9 +79,30 @@ mm.add('(min-width: 701px) and (prefers-reduced-motion: no-preference)', () => {
       trigger: '.story', start: 'top top', end: 'bottom bottom', scrub: .85, invalidateOnRefresh: true
     }
   });
-  timeline.to(jar, { x: 0, y: () => innerHeight * .025, rotation: 0, scale: .76, duration: 1 })
-    .to(jar, { x: () => innerWidth * .24, y: () => -innerHeight * .15, rotation: -10, scale: .78, duration: 1 })
-    .to(jar, { x: () => innerWidth * .23, y: 0, rotation: 8, scale: 1.12, duration: 1 });
+ timeline
+  .to(jar, {
+    x: 0,
+    y: () => -innerHeight * .045,
+    rotation: 0,
+    scale: .76,
+    duration: 1
+  })
+  .to(jar, {
+    x: () => innerWidth * .24,
+    y: () => innerWidth <= 1024
+      ? innerHeight * .035
+      : -innerHeight * .15,
+    rotation: -10,
+    scale: .78,
+    duration: 1
+  })
+  .to(jar, {
+    x: () => innerWidth * .23,
+    y: 0,
+    rotation: 8,
+    scale: 1.12,
+    duration: 1
+  });
 
   gsap.from('.ingredient', {
     opacity: 0, y: 24, scale: .92, stagger: .12, ease: 'power2.out', scrollTrigger: {
